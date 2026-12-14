@@ -1,0 +1,13 @@
+﻿# Autosave do MATLAB
+*.asv
+*.m~
+
+# Saidas
+*.mat
+*.fig
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
